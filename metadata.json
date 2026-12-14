@@ -1,0 +1,6 @@
+{
+  "name": "StokKu CI4 — Manajemen Inventori CodeIgniter 4",
+  "description": "Aplikasi Manajemen Inventori berbasis pola CodeIgniter 4 & MySQL lengkap dengan multi-role RBAC, CRUD master & transaksi stok, ekspor laporan PDF/Excel, REST API Explorer, dan generator kode sumber CI4 siap pakai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
